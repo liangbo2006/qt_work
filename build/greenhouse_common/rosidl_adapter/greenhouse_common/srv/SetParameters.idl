@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from greenhouse_common/srv/SetParameters.srv
+// generated code does not contain a copyright notice
+
+
+module greenhouse_common {
+  module srv {
+    @verbatim (language="comment", text=
+      "参数设置服务")
+    struct SetParameters_Request {
+      string device_id;
+
+      double temp_setpoint;
+
+      double humidity_setpoint;
+
+      double soil_moisture_setpoint;
+    };
+    struct SetParameters_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

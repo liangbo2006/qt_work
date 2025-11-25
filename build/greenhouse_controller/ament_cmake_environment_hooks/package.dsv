@@ -1,0 +1,4 @@
+source;share/greenhouse_controller/local_setup.bash
+source;share/greenhouse_controller/local_setup.dsv
+source;share/greenhouse_controller/local_setup.sh
+source;share/greenhouse_controller/local_setup.zsh

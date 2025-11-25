@@ -1,0 +1,40 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from greenhouse_common/msg/ControlCommand.msg
+// generated code does not contain a copyright notice
+
+
+module greenhouse_common {
+  module msg {
+    @verbatim (language="comment", text=
+      "控制命令消息")
+    struct ControlCommand {
+      @verbatim (language="comment", text=
+        "风扇控制")
+      boolean fan_control;
+
+      @verbatim (language="comment", text=
+        "水泵控制")
+      boolean water_pump_control;
+
+      @verbatim (language="comment", text=
+        "灯光控制")
+      boolean light_control;
+
+      @verbatim (language="comment", text=
+        "窗户控制")
+      boolean window_control;
+
+      @verbatim (language="comment", text=
+        "温度设定值")
+      double temp_setpoint;
+
+      @verbatim (language="comment", text=
+        "湿度设定值")
+      double humidity_setpoint;
+
+      @verbatim (language="comment", text=
+        "目标设备ID")
+      string device_id;
+    };
+  };
+};

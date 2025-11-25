@@ -1,0 +1,176 @@
+[0.000000] (-) TimerEvent: {}
+[0.001132] (-) JobUnselected: {'identifier': 'greenhouse_alarm'}
+[0.001328] (-) JobUnselected: {'identifier': 'greenhouse_common'}
+[0.001449] (-) JobUnselected: {'identifier': 'greenhouse_controller'}
+[0.001594] (-) JobUnselected: {'identifier': 'greenhouse_data_manager'}
+[0.001636] (-) JobUnselected: {'identifier': 'greenhouse_sensor_sim'}
+[0.001678] (-) JobUnselected: {'identifier': 'greenhouse_web_server'}
+[0.001715] (-) JobUnselected: {'identifier': 'greenhouse_workspace'}
+[0.001759] (greenhouse_ui) JobQueued: {'identifier': 'greenhouse_ui', 'dependencies': OrderedDict([('greenhouse_common', '/home/lb/greenhouse_ws/install/greenhouse_common')])}
+[0.001806] (greenhouse_bringup) JobQueued: {'identifier': 'greenhouse_bringup', 'dependencies': OrderedDict([('greenhouse_common', '/home/lb/greenhouse_ws/install/greenhouse_common'), ('greenhouse_alarm', '/home/lb/greenhouse_ws/install/greenhouse_alarm'), ('greenhouse_controller', '/home/lb/greenhouse_ws/install/greenhouse_controller'), ('greenhouse_data_manager', '/home/lb/greenhouse_ws/install/greenhouse_data_manager'), ('greenhouse_ui', '/home/lb/greenhouse_ws/install/greenhouse_ui')])}
+[0.001874] (greenhouse_ui) JobStarted: {'identifier': 'greenhouse_ui'}
+[0.015071] (greenhouse_ui) JobProgress: {'identifier': 'greenhouse_ui', 'progress': 'cmake'}
+[0.016113] (greenhouse_ui) Command: {'cmd': ['/usr/bin/cmake', '/home/lb/greenhouse_ws/src/greenhouse_ui', '-DCMAKE_INSTALL_PREFIX=/home/lb/greenhouse_ws/install/greenhouse_ui'], 'cwd': '/home/lb/greenhouse_ws/build/greenhouse_ui', 'env': OrderedDict([('TERM_SESSION_ID', 'd6d1e29e-ef96-4b74-8c88-7bcd010fbd14'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_CA:en'), ('USER', 'lb'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lb/greenhouse_ws/install/greenhouse_common/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/MVS/lib/:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/usr/lib/x86_64-linux-gnu/:/usr/lib/x86_64-linux-gnu/:/usr/local/cuda-12.4/lib64:/usr/local/cuda-12.4/lib64:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/TensorRT-10.11.0.33/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('HOME', '/home/lb'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/lb/greenhouse_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('TERMINAL_EMULATOR', 'JetBrains-JediTerm'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '2781'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '3221'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=f85a2941783acb63a825637769256f64'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/lb/anaconda3'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '15203'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/lb/greenhouse_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'lb'), ('JOURNAL_STREAM', '8:10114'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lb'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/usr/local/cuda-12.4/bin:/opt/MVS/bin:/home/lb/python3.10.14/bin:/usr/local/cuda-12.4/bin:/home/lb/anaconda3/condabin:/opt/TensorRT-10.11.0.33/bin:/home/lb/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/MVS/bin:/opt/MVS/bin'), ('SESSION_MANAGER', 'local/lb-Legion-Y9000P-IRX8:@/tmp/.ICE-unix/3221,unix/lb-Legion-Y9000P-IRX8:/tmp/.ICE-unix/3221'), ('INVOCATION_ID', 'bb31fc2c83144ee1b92e8953006c4411'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('FIG_TERM', '1'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/home/lb/greenhouse_ws/install/greenhouse_common:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/lb/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/lb/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/lb/greenhouse_ws/build/greenhouse_ui'), ('PROCESS_LAUNCHED_BY_CW', '1'), ('INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/lb/anaconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=f85a2941783acb63a825637769256f64'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lb/greenhouse_ws/install/greenhouse_common/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PROCESS_LAUNCHED_BY_Q', '1'), ('CMAKE_PREFIX_PATH', '/home/lb/greenhouse_ws/install/greenhouse_common:/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[0.086085] (greenhouse_ui) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.100005] (-) TimerEvent: {}
+[0.149264] (greenhouse_ui) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.157912] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.200153] (-) TimerEvent: {}
+[0.242928] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.251218] (greenhouse_ui) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.251489] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.252008] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.255369] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.300330] (-) TimerEvent: {}
+[0.358557] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.367043] (greenhouse_ui) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.367461] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.368068] (greenhouse_ui) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.370262] (greenhouse_ui) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400498] (-) TimerEvent: {}
+[0.500768] (-) TimerEvent: {}
+[0.570177] (greenhouse_ui) StdoutLine: {'line': b'-- Found Python3: /usr/local/bin/python3 (found version "3.10.14") found components: Interpreter \n'}
+[0.600889] (-) TimerEvent: {}
+[0.676547] (greenhouse_ui) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.701063] (-) TimerEvent: {}
+[0.719781] (greenhouse_ui) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.724770] (greenhouse_ui) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.733438] (greenhouse_ui) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.746254] (greenhouse_ui) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.763324] (greenhouse_ui) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.801236] (-) TimerEvent: {}
+[0.809738] (greenhouse_ui) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.812422] (greenhouse_ui) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.901444] (-) TimerEvent: {}
+[0.925379] (greenhouse_ui) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.954361] (greenhouse_ui) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.001584] (-) TimerEvent: {}
+[1.004204] (greenhouse_ui) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.013109] (greenhouse_ui) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.097300] (greenhouse_ui) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.097878] (greenhouse_ui) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.101671] (-) TimerEvent: {}
+[1.191056] (greenhouse_ui) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.192546] (greenhouse_ui) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.201760] (-) TimerEvent: {}
+[1.246952] (greenhouse_ui) StdoutLine: {'line': b'-- Found greenhouse_common: 1.0.0 (/home/lb/greenhouse_ws/install/greenhouse_common/share/greenhouse_common/cmake)\n'}
+[1.280221] (greenhouse_ui) StdoutLine: {'line': b'-- Qt5 found, building with GUI support\n'}
+[1.283010] (greenhouse_ui) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.301867] (-) TimerEvent: {}
+[1.380370] (greenhouse_ui) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.381447] (greenhouse_ui) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.381619] (greenhouse_ui) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.381686] (greenhouse_ui) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.382428] (greenhouse_ui) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[1.382586] (greenhouse_ui) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[1.383010] (greenhouse_ui) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.383813] (greenhouse_ui) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.383955] (greenhouse_ui) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.384298] (greenhouse_ui) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.385579] (greenhouse_ui) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.401980] (-) TimerEvent: {}
+[1.431559] (greenhouse_ui) StdoutLine: {'line': b'-- Generating done\n'}
+[1.435613] (greenhouse_ui) StdoutLine: {'line': b'-- Build files have been written to: /home/lb/greenhouse_ws/build/greenhouse_ui\n'}
+[1.445694] (greenhouse_ui) CommandEnded: {'returncode': 0}
+[1.448401] (greenhouse_ui) JobProgress: {'identifier': 'greenhouse_ui', 'progress': 'build'}
+[1.448438] (greenhouse_ui) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lb/greenhouse_ws/build/greenhouse_ui', '--', '-j32', '-l32'], 'cwd': '/home/lb/greenhouse_ws/build/greenhouse_ui', 'env': OrderedDict([('TERM_SESSION_ID', 'd6d1e29e-ef96-4b74-8c88-7bcd010fbd14'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_CA:en'), ('USER', 'lb'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lb/greenhouse_ws/install/greenhouse_common/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/MVS/lib/:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/usr/lib/x86_64-linux-gnu/:/usr/lib/x86_64-linux-gnu/:/usr/local/cuda-12.4/lib64:/usr/local/cuda-12.4/lib64:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/TensorRT-10.11.0.33/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('HOME', '/home/lb'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/lb/greenhouse_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('TERMINAL_EMULATOR', 'JetBrains-JediTerm'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '2781'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '3221'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=f85a2941783acb63a825637769256f64'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/lb/anaconda3'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '15203'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/lb/greenhouse_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'lb'), ('JOURNAL_STREAM', '8:10114'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lb'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/usr/local/cuda-12.4/bin:/opt/MVS/bin:/home/lb/python3.10.14/bin:/usr/local/cuda-12.4/bin:/home/lb/anaconda3/condabin:/opt/TensorRT-10.11.0.33/bin:/home/lb/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/MVS/bin:/opt/MVS/bin'), ('SESSION_MANAGER', 'local/lb-Legion-Y9000P-IRX8:@/tmp/.ICE-unix/3221,unix/lb-Legion-Y9000P-IRX8:/tmp/.ICE-unix/3221'), ('INVOCATION_ID', 'bb31fc2c83144ee1b92e8953006c4411'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('FIG_TERM', '1'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/home/lb/greenhouse_ws/install/greenhouse_common:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/lb/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/lb/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/lb/greenhouse_ws/build/greenhouse_ui'), ('PROCESS_LAUNCHED_BY_CW', '1'), ('INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/lb/anaconda3/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=f85a2941783acb63a825637769256f64'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lb/greenhouse_ws/install/greenhouse_common/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PROCESS_LAUNCHED_BY_Q', '1'), ('CMAKE_PREFIX_PATH', '/home/lb/greenhouse_ws/install/greenhouse_common:/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[1.502116] (-) TimerEvent: {}
+[1.505698] (greenhouse_ui) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target upper_computer_node\x1b[0m\n'}
+[1.602242] (-) TimerEvent: {}
+[1.702597] (-) TimerEvent: {}
+[1.802986] (-) TimerEvent: {}
+[1.852952] (greenhouse_ui) StdoutLine: {'line': b'[ 25%] Built target upper_computer_node_autogen\n'}
+[1.877962] (greenhouse_ui) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/upper_computer_node.dir/src/upper_computer_node.cpp.o\x1b[0m\n'}
+[1.880376] (greenhouse_ui) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/upper_computer_node.dir/upper_computer_node_autogen/mocs_compilation.cpp.o\x1b[0m\n'}
+[1.903190] (-) TimerEvent: {}
+[2.003556] (-) TimerEvent: {}
+[2.103871] (-) TimerEvent: {}
+[2.204277] (-) TimerEvent: {}
+[2.304677] (-) TimerEvent: {}
+[2.404987] (-) TimerEvent: {}
+[2.505308] (-) TimerEvent: {}
+[2.605602] (-) TimerEvent: {}
+[2.705924] (-) TimerEvent: {}
+[2.806262] (-) TimerEvent: {}
+[2.906642] (-) TimerEvent: {}
+[3.006994] (-) TimerEvent: {}
+[3.107322] (-) TimerEvent: {}
+[3.207703] (-) TimerEvent: {}
+[3.308102] (-) TimerEvent: {}
+[3.408552] (-) TimerEvent: {}
+[3.508874] (-) TimerEvent: {}
+[3.609261] (-) TimerEvent: {}
+[3.709646] (-) TimerEvent: {}
+[3.810047] (-) TimerEvent: {}
+[3.910454] (-) TimerEvent: {}
+[4.010790] (-) TimerEvent: {}
+[4.111163] (-) TimerEvent: {}
+[4.211532] (-) TimerEvent: {}
+[4.311861] (-) TimerEvent: {}
+[4.412218] (-) TimerEvent: {}
+[4.512653] (-) TimerEvent: {}
+[4.613086] (-) TimerEvent: {}
+[4.624989] (greenhouse_ui) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:33:8:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K:\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[Kslots\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.625223] (greenhouse_ui) StderrLine: {'line': b'   33 | private\x1b[01;31m\x1b[K \x1b[m\x1b[K\x1b[32m\x1b[Kslots\x1b[m\x1b[K:\n'}
+[4.625293] (greenhouse_ui) StderrLine: {'line': b'      |        \x1b[01;31m\x1b[K^\x1b[m\x1b[K\x1b[32m\x1b[K~~~~~\x1b[m\x1b[K\n'}
+[4.625348] (greenhouse_ui) StderrLine: {'line': b'      |        \x1b[32m\x1b[K:\x1b[m\x1b[K\n'}
+[4.627298] (greenhouse_ui) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:33:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslots\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[4.627440] (greenhouse_ui) StderrLine: {'line': b'   33 | private \x1b[01;31m\x1b[Kslots\x1b[m\x1b[K:\n'}
+[4.627504] (greenhouse_ui) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.713275] (-) TimerEvent: {}
+[4.753713] (greenhouse_ui) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid SimpleGreenhouseUI::setup_control_tab(QTabWidget*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.753907] (greenhouse_ui) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:123:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kon_fan_button_clicked\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[KSimpleGreenhouseUI\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.753974] (greenhouse_ui) StderrLine: {'line': b'  123 |         connect(fan_button_, &QPushButton::clicked, this, &SimpleGreenhouseUI::\x1b[01;31m\x1b[Kon_fan_button_clicked\x1b[m\x1b[K);\n'}
+[4.754031] (greenhouse_ui) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.813465] (-) TimerEvent: {}
+[4.913908] (-) TimerEvent: {}
+[5.014317] (-) TimerEvent: {}
+[5.114662] (-) TimerEvent: {}
+[5.215022] (-) TimerEvent: {}
+[5.315382] (-) TimerEvent: {}
+[5.415758] (-) TimerEvent: {}
+[5.516106] (-) TimerEvent: {}
+[5.616418] (-) TimerEvent: {}
+[5.716724] (-) TimerEvent: {}
+[5.817211] (-) TimerEvent: {}
+[5.917612] (-) TimerEvent: {}
+[6.017945] (-) TimerEvent: {}
+[6.118328] (-) TimerEvent: {}
+[6.218751] (-) TimerEvent: {}
+[6.319137] (-) TimerEvent: {}
+[6.419523] (-) TimerEvent: {}
+[6.519845] (-) TimerEvent: {}
+[6.620227] (-) TimerEvent: {}
+[6.720613] (-) TimerEvent: {}
+[6.821031] (-) TimerEvent: {}
+[6.921457] (-) TimerEvent: {}
+[7.021760] (-) TimerEvent: {}
+[7.122075] (-) TimerEvent: {}
+[7.222463] (-) TimerEvent: {}
+[7.323003] (-) TimerEvent: {}
+[7.423394] (-) TimerEvent: {}
+[7.523732] (-) TimerEvent: {}
+[7.624048] (-) TimerEvent: {}
+[7.724431] (-) TimerEvent: {}
+[7.824843] (-) TimerEvent: {}
+[7.925133] (-) TimerEvent: {}
+[8.025495] (-) TimerEvent: {}
+[8.125808] (-) TimerEvent: {}
+[8.226207] (-) TimerEvent: {}
+[8.326633] (-) TimerEvent: {}
+[8.427065] (-) TimerEvent: {}
+[8.527447] (-) TimerEvent: {}
+[8.627854] (-) TimerEvent: {}
+[8.728173] (-) TimerEvent: {}
+[8.828581] (-) TimerEvent: {}
+[8.928970] (-) TimerEvent: {}
+[9.029382] (-) TimerEvent: {}
+[9.129805] (-) TimerEvent: {}
+[9.230228] (-) TimerEvent: {}
+[9.276009] (greenhouse_ui) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/upper_computer_node.dir/build.make:90\xef\xbc\x9aCMakeFiles/upper_computer_node.dir/src/upper_computer_node.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[9.276465] (greenhouse_ui) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:138\xef\xbc\x9aCMakeFiles/upper_computer_node.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[9.276892] (greenhouse_ui) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[9.279972] (greenhouse_ui) CommandEnded: {'returncode': 2}
+[9.289437] (greenhouse_ui) JobEnded: {'identifier': 'greenhouse_ui', 'rc': 2}
+[9.300050] (greenhouse_bringup) JobSkipped: {'identifier': 'greenhouse_bringup'}
+[9.300113] (-) EventReactorShutdown: {}

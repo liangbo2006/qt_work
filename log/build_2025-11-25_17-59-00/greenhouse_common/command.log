@@ -1,0 +1,4 @@
+Invoking command in '/home/lb/greenhouse_ws/build/greenhouse_common': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lb/greenhouse_ws/build/greenhouse_common -- -j32 -l32
+Invoked command in '/home/lb/greenhouse_ws/build/greenhouse_common' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lb/greenhouse_ws/build/greenhouse_common -- -j32 -l32
+Invoking command in '/home/lb/greenhouse_ws/build/greenhouse_common': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lb/greenhouse_ws/build/greenhouse_common
+Invoked command in '/home/lb/greenhouse_ws/build/greenhouse_common' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lb/greenhouse_ws/build/greenhouse_common

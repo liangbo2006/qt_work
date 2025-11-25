@@ -1,0 +1,41 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from greenhouse_common/msg/SensorData.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module greenhouse_common {
+  module msg {
+    @verbatim (language="comment", text=
+      "传感器数据消息")
+    struct SensorData {
+      @verbatim (language="comment", text=
+        "温度 (°C)")
+      double temperature;
+
+      @verbatim (language="comment", text=
+        "湿度 (%)")
+      double humidity;
+
+      @verbatim (language="comment", text=
+        "土壤湿度 (%)")
+      double soil_moisture;
+
+      @verbatim (language="comment", text=
+        "光照强度 (lux)")
+      double light_intensity;
+
+      @verbatim (language="comment", text=
+        "CO2浓度 (ppm)")
+      double co2_level;
+
+      @verbatim (language="comment", text=
+        "时间戳")
+      builtin_interfaces::msg::Time timestamp;
+
+      @verbatim (language="comment", text=
+        "设备ID")
+      string device_id;
+    };
+  };
+};

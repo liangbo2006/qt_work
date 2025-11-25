@@ -1,0 +1,14 @@
+[01m[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:33:8:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K:[m[K’ before ‘[01m[Kslots[m[K’
+   33 | private[01;31m[K [m[K[32m[Kslots[m[K:
+      |        [01;31m[K^[m[K[32m[K~~~~~[m[K
+      |        [32m[K:[m[K
+[01m[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:33:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kslots[m[K’ does not name a type
+   33 | private [01;31m[Kslots[m[K:
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:[m[K In member function ‘[01m[Kvoid SimpleGreenhouseUI::setup_control_tab(QTabWidget*)[m[K’:
+[01m[K/home/lb/greenhouse_ws/src/greenhouse_ui/src/upper_computer_node.cpp:123:80:[m[K [01;31m[Kerror: [m[K‘[01m[Kon_fan_button_clicked[m[K’ is not a member of ‘[01m[KSimpleGreenhouseUI[m[K’
+  123 |         connect(fan_button_, &QPushButton::clicked, this, &SimpleGreenhouseUI::[01;31m[Kon_fan_button_clicked[m[K);
+      |                                                                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/upper_computer_node.dir/build.make:90：CMakeFiles/upper_computer_node.dir/src/upper_computer_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/upper_computer_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

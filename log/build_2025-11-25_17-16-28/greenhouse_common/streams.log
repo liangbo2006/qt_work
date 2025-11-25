@@ -1,0 +1,37 @@
+[0.014s] Invoking command in '/home/lb/greenhouse_ws/build/greenhouse_common': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lb/greenhouse_ws/src/greenhouse_common -DCMAKE_INSTALL_PREFIX=/home/lb/greenhouse_ws/install/greenhouse_common
+[0.104s] -- The C compiler identification is GNU 11.4.0
+[0.170s] -- The CXX compiler identification is GNU 11.4.0
+[0.181s] -- Detecting C compiler ABI info
+[0.267s] -- Detecting C compiler ABI info - done
+[0.275s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.276s] -- Detecting C compile features
+[0.276s] -- Detecting C compile features - done
+[0.280s] -- Detecting CXX compiler ABI info
+[0.379s] -- Detecting CXX compiler ABI info - done
+[0.387s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.387s] -- Detecting CXX compile features
+[0.388s] -- Detecting CXX compile features - done
+[0.392s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.578s] -- Found Python3: /usr/local/bin/python3 (found version "3.10.14") found components: Interpreter 
+[0.694s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.698s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.705s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.757s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.800s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.817s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[1.198s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.459s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.788s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.818s] -- Found PythonInterp: /usr/local/bin/python3 (found suitable version "3.10.14", minimum required is "3.6") 
+[1.821s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.853s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.14", minimum required is "3.5") 
+[1.853s] -- Using PYTHON_EXECUTABLE: /usr/local/bin/python3
+[1.853s] -- Using PYTHON_INCLUDE_DIRS: /usr/local/include/python3.10
+[1.853s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.878s] -- Found PythonExtra: .so  
+[1.932s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.953s] -- Added test 'lint_cmake' to check CMake code style
+[1.954s] -- Added test 'xmllint' to check XML markup files
+[1.956s] -- Configuring done
+[1.993s] -- Generating done
+[2.006s] -- Build files have been written to: /home/lb/greenhouse_ws/build/greenhouse_common

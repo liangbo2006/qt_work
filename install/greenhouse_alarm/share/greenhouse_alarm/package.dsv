@@ -1,0 +1,8 @@
+source;share/greenhouse_alarm/hook/cmake_prefix_path.ps1
+source;share/greenhouse_alarm/hook/cmake_prefix_path.dsv
+source;share/greenhouse_alarm/hook/cmake_prefix_path.sh
+source;share/greenhouse_alarm/local_setup.bash
+source;share/greenhouse_alarm/local_setup.dsv
+source;share/greenhouse_alarm/local_setup.ps1
+source;share/greenhouse_alarm/local_setup.sh
+source;share/greenhouse_alarm/local_setup.zsh

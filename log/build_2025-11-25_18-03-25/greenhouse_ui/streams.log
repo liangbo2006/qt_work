@@ -1,0 +1,54 @@
+[0.017s] Invoking command in '/home/lb/greenhouse_ws/build/greenhouse_ui': CMAKE_PREFIX_PATH=/home/lb/greenhouse_ws/install/greenhouse_common:/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/opt/ros/humble LD_LIBRARY_PATH=/home/lb/greenhouse_ws/install/greenhouse_common/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/MVS/lib/:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/usr/lib/x86_64-linux-gnu/:/usr/lib/x86_64-linux-gnu/:/usr/local/cuda-12.4/lib64:/usr/local/cuda-12.4/lib64:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/TensorRT-10.11.0.33/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/lb/greenhouse_ws/build/greenhouse_ui -- -j32 -l32
+[0.044s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.198s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.229s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.232s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.238s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.249s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.263s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.298s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.299s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.414s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.470s] -- Found greenhouse_common: 1.0.0 (/home/lb/greenhouse_ws/install/greenhouse_common/share/greenhouse_common/cmake)
+[0.493s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.583s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.584s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.584s] -- Configured cppcheck include dirs: 
+[0.584s] -- Configured cppcheck exclude dirs and/or files: 
+[0.584s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.584s] -- Configured cpplint exclude dirs and/or files: 
+[0.585s] -- Added test 'lint_cmake' to check CMake code style
+[0.586s] -- Added test 'uncrustify' to check C / C++ code style
+[0.586s] -- Configured uncrustify additional arguments: 
+[0.586s] -- Added test 'xmllint' to check XML markup files
+[0.586s] -- Configuring done
+[0.618s] -- Generating done
+[0.623s] -- Build files have been written to: /home/lb/greenhouse_ws/build/greenhouse_ui
+[0.668s] [ 25%] [34m[1mAutomatic MOC and UIC for target upper_computer_node[0m
+[1.018s] [ 25%] Built target upper_computer_node_autogen
+[1.031s] [35m[1mConsolidate compiler generated dependencies of target upper_computer_node[0m
+[1.050s] [ 50%] [32mBuilding CXX object CMakeFiles/upper_computer_node.dir/upper_computer_node_autogen/mocs_compilation.cpp.o[0m
+[1.052s] [ 75%] [32mBuilding CXX object CMakeFiles/upper_computer_node.dir/src/upper_computer_node.cpp.o[0m
+[15.511s] [100%] [32m[1mLinking CXX executable upper_computer_node[0m
+[16.742s] [100%] Built target upper_computer_node
+[16.754s] Invoked command in '/home/lb/greenhouse_ws/build/greenhouse_ui' returned '0': CMAKE_PREFIX_PATH=/home/lb/greenhouse_ws/install/greenhouse_common:/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/opt/ros/humble LD_LIBRARY_PATH=/home/lb/greenhouse_ws/install/greenhouse_common/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/MVS/lib/:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/usr/lib/x86_64-linux-gnu/:/usr/lib/x86_64-linux-gnu/:/usr/local/cuda-12.4/lib64:/usr/local/cuda-12.4/lib64:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/TensorRT-10.11.0.33/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/lb/greenhouse_ws/build/greenhouse_ui -- -j32 -l32
+[16.768s] Invoking command in '/home/lb/greenhouse_ws/build/greenhouse_ui': CMAKE_PREFIX_PATH=/home/lb/greenhouse_ws/install/greenhouse_common:/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/opt/ros/humble LD_LIBRARY_PATH=/home/lb/greenhouse_ws/install/greenhouse_common/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/MVS/lib/:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/usr/lib/x86_64-linux-gnu/:/usr/lib/x86_64-linux-gnu/:/usr/local/cuda-12.4/lib64:/usr/local/cuda-12.4/lib64:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/TensorRT-10.11.0.33/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --install /home/lb/greenhouse_ws/build/greenhouse_ui
+[16.777s] -- Install configuration: ""
+[16.777s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/lib/greenhouse_ui/upper_computer_node
+[16.783s] -- Set runtime path of "/home/lb/greenhouse_ws/install/greenhouse_ui/lib/greenhouse_ui/upper_computer_node" to ""
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/ament_index/resource_index/package_run_dependencies/greenhouse_ui
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/ament_index/resource_index/parent_prefix_path/greenhouse_ui
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/environment/ament_prefix_path.sh
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/environment/ament_prefix_path.dsv
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/environment/path.sh
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/environment/path.dsv
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/local_setup.bash
+[16.783s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/local_setup.sh
+[16.784s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/local_setup.zsh
+[16.784s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/local_setup.dsv
+[16.784s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/package.dsv
+[16.784s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/ament_index/resource_index/packages/greenhouse_ui
+[16.784s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/cmake/greenhouse_uiConfig.cmake
+[16.784s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/cmake/greenhouse_uiConfig-version.cmake
+[16.784s] -- Installing: /home/lb/greenhouse_ws/install/greenhouse_ui/share/greenhouse_ui/package.xml
+[16.786s] Invoked command in '/home/lb/greenhouse_ws/build/greenhouse_ui' returned '0': CMAKE_PREFIX_PATH=/home/lb/greenhouse_ws/install/greenhouse_common:/home/lb/greenhouse_ws/install/greenhouse_data_manager:/home/lb/greenhouse_ws/install/greenhouse_controller:/home/lb/greenhouse_ws/install/greenhouse_alarm:/opt/ros/humble LD_LIBRARY_PATH=/home/lb/greenhouse_ws/install/greenhouse_common/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/MVS/lib/:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/opt/TensorRT-10.11.0.33/lib:/usr/lib/x86_64-linux-gnu/:/usr/lib/x86_64-linux-gnu/:/usr/local/cuda-12.4/lib64:/usr/local/cuda-12.4/lib64:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/TensorRT-10.11.0.33/lib:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --install /home/lb/greenhouse_ws/build/greenhouse_ui

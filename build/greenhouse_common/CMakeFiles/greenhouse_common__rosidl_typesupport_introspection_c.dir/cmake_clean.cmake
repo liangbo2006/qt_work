@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/alarm__type_support.c.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/alarm__type_support.c.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/control_command__type_support.c.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/control_command__type_support.c.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/device_status__type_support.c.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/device_status__type_support.c.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/sensor_data__type_support.c.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/sensor_data__type_support.c.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/srv/detail/set_parameters__type_support.c.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/greenhouse_common/srv/detail/set_parameters__type_support.c.o.d"
+  "libgreenhouse_common__rosidl_typesupport_introspection_c.pdb"
+  "libgreenhouse_common__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/alarm__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/alarm__type_support.c"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/control_command__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/control_command__type_support.c"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/device_status__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/device_status__type_support.c"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/sensor_data__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/greenhouse_common/msg/detail/sensor_data__type_support.c"
+  "rosidl_typesupport_introspection_c/greenhouse_common/srv/detail/set_parameters__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/greenhouse_common/srv/detail/set_parameters__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/greenhouse_common__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

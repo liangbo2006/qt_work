@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "greenhouse_common__py",
+		"source" : "/home/lb/greenhouse_ws/build/greenhouse_common/greenhouse_common__py"
+	}
+}

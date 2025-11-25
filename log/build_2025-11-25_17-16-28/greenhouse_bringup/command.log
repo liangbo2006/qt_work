@@ -1,0 +1,2 @@
+Invoking command in '/home/lb/greenhouse_ws/build/greenhouse_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lb/greenhouse_ws/src/greenhouse_bringup -DCMAKE_INSTALL_PREFIX=/home/lb/greenhouse_ws/install/greenhouse_bringup
+Invoked command in '/home/lb/greenhouse_ws/build/greenhouse_bringup' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lb/greenhouse_ws/src/greenhouse_bringup -DCMAKE_INSTALL_PREFIX=/home/lb/greenhouse_ws/install/greenhouse_bringup

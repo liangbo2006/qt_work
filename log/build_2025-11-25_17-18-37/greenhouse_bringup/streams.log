@@ -1,0 +1,22 @@
+[0.013s] Invoking command in '/home/lb/greenhouse_ws/build/greenhouse_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lb/greenhouse_ws/src/greenhouse_bringup -DCMAKE_INSTALL_PREFIX=/home/lb/greenhouse_ws/install/greenhouse_bringup
+[0.025s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.217s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[0.217s]   By not providing "Findlaunch_ros.cmake" in CMAKE_MODULE_PATH this project
+[0.217s]   has asked CMake to find a package configuration file provided by
+[0.217s]   "launch_ros", but CMake did not find one.
+[0.217s] 
+[0.218s]   Could not find a package configuration file provided by "launch_ros" with
+[0.218s]   any of the following names:
+[0.218s] 
+[0.218s]     launch_rosConfig.cmake
+[0.218s]     launch_ros-config.cmake
+[0.218s] 
+[0.218s]   Add the installation prefix of "launch_ros" to CMAKE_PREFIX_PATH or set
+[0.218s]   "launch_ros_DIR" to a directory containing one of the above files.  If
+[0.218s]   "launch_ros" provides a separate development package or SDK, be sure it has
+[0.218s]   been installed.
+[0.218s] 
+[0.218s] [0m
+[0.218s] -- Configuring incomplete, errors occurred!
+[0.218s] See also "/home/lb/greenhouse_ws/build/greenhouse_bringup/CMakeFiles/CMakeOutput.log".
+[0.220s] Invoked command in '/home/lb/greenhouse_ws/build/greenhouse_bringup' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lb/greenhouse_ws/src/greenhouse_bringup -DCMAKE_INSTALL_PREFIX=/home/lb/greenhouse_ws/install/greenhouse_bringup

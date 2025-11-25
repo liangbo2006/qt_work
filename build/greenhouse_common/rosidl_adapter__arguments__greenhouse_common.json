@@ -1,0 +1,10 @@
+{
+  "package_name": "greenhouse_common",
+  "non_idl_tuples": [
+    "/home/lb/greenhouse_ws/src/greenhouse_common:msg/SensorData.msg",
+    "/home/lb/greenhouse_ws/src/greenhouse_common:msg/ControlCommand.msg",
+    "/home/lb/greenhouse_ws/src/greenhouse_common:msg/DeviceStatus.msg",
+    "/home/lb/greenhouse_ws/src/greenhouse_common:msg/Alarm.msg",
+    "/home/lb/greenhouse_ws/src/greenhouse_common:srv/SetParameters.srv"
+  ]
+}

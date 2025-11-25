@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/alarm__type_support_c.cpp.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/alarm__type_support_c.cpp.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/control_command__type_support_c.cpp.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/control_command__type_support_c.cpp.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/device_status__type_support_c.cpp.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/device_status__type_support_c.cpp.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/sensor_data__type_support_c.cpp.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/sensor_data__type_support_c.cpp.o.d"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/srv/detail/set_parameters__type_support_c.cpp.o"
+  "CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/greenhouse_common/srv/detail/set_parameters__type_support_c.cpp.o.d"
+  "libgreenhouse_common__rosidl_typesupport_fastrtps_c.pdb"
+  "libgreenhouse_common__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/alarm__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/alarm__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/control_command__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/control_command__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/device_status__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/device_status__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/sensor_data__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/msg/detail/sensor_data__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/srv/detail/set_parameters__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/greenhouse_common/srv/detail/set_parameters__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/greenhouse_common__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
